@@ -1,0 +1,2 @@
+done: 16 of 40 words are right, word 39 is 9999
+0.6 us later: 40 of 40 words are right

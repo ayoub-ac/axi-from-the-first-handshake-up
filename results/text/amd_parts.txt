@@ -1,0 +1,4 @@
+buffer 0: status 88000200, first word a0
+buffer 1: status 80000200, first word 7c
+buffer 2: status 84000010, first word fc
+buffer 3: status 00000000, first word 0

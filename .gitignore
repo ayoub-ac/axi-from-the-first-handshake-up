@@ -1,0 +1,7 @@
+__pycache__/
+*.jou
+*.log
+build/
+results/waves/
+results/transfers/
+*.xsa

@@ -1,0 +1,282 @@
+{
+ "a7": {
+  "wns": 1.635,
+  "whs": 0.036,
+  "slack_max_clk": 1.635,
+  "slack_min_clk": 0.036,
+  "slack_max_tx_clk": 5.708,
+  "slack_min_tx_clk": 0.038,
+  "slack_max_rx_clk": 7.697,
+  "slack_min_rx_clk": 0.098,
+  "mii_tx_max": 18.51,
+  "mii_tx_min": 3.375,
+  "mii_rx_max": 10.177,
+  "mii_rx_min": 6.989,
+  "parts": {
+   "recorder_a7": {
+    "lut": 1293,
+    "ff": 2065,
+    "bram": 8.0,
+    "module": "(top)"
+   },
+   "(recorder_a7)": {
+    "lut": 6,
+    "ff": 27,
+    "bram": 0.0,
+    "module": "(top)"
+   },
+   "core": {
+    "lut": 985,
+    "ff": 1712,
+    "bram": 5.5,
+    "module": "recorder_net"
+   },
+   "(core)": {
+    "lut": 13,
+    "ff": 99,
+    "bram": 0.0,
+    "module": "recorder_net"
+   },
+   "front": {
+    "lut": 241,
+    "ff": 459,
+    "bram": 4.5,
+    "module": "recorder"
+   },
+   "(front)": {
+    "lut": 3,
+    "ff": 52,
+    "bram": 0.0,
+    "module": "recorder"
+   },
+   "pack": {
+    "lut": 79,
+    "ff": 237,
+    "bram": 0.0,
+    "module": "packer"
+   },
+   "thermometer": {
+    "lut": 93,
+    "ff": 88,
+    "bram": 0.0,
+    "module": "tmp102"
+   },
+   "engine": {
+    "lut": 84,
+    "ff": 54,
+    "bram": 0.0,
+    "module": "i2c_byte"
+   },
+   "net": {
+    "lut": 715,
+    "ff": 1118,
+    "bram": 1.0,
+    "module": "net_udp"
+   },
+   "(net)": {
+    "lut": 0,
+    "ff": 237,
+    "bram": 0.0,
+    "module": "net_udp"
+   },
+   "receiver": {
+    "lut": 235,
+    "ff": 381,
+    "bram": 0.0,
+    "module": "net_rx"
+   },
+   "sender": {
+    "lut": 451,
+    "ff": 462,
+    "bram": 0.0,
+    "module": "net_tx"
+   },
+   "mac": {
+    "lut": 280,
+    "ff": 304,
+    "bram": 2.5,
+    "module": "eth_mac"
+   },
+   "cross_r": {
+    "lut": 27,
+    "ff": 50,
+    "bram": 0.0,
+    "module": "fifo_async__parameterized0"
+   },
+   "taker": {
+    "lut": 72,
+    "ff": 70,
+    "bram": 0.0,
+    "module": "mii_rx"
+   }
+  }
+ },
+ "z7": {
+  "wns": 1.909,
+  "whs": 0.034,
+  "parts": {
+   "sys_wrapper": {
+    "lut": 1945,
+    "ff": 2519,
+    "bram": 4.5,
+    "module": "(top)"
+   },
+   "(sys_wrapper)": {
+    "lut": 0,
+    "ff": 0,
+    "bram": 0.0,
+    "module": "(top)"
+   },
+   "sys_i": {
+    "lut": 1945,
+    "ff": 2519,
+    "bram": 4.5,
+    "module": "sys"
+   },
+   "ps_axi_periph": {
+    "lut": 359,
+    "ff": 428,
+    "bram": 0.0,
+    "module": "sys_ps_axi_periph_0"
+   },
+   "s00_couplers": {
+    "lut": 359,
+    "ff": 428,
+    "bram": 0.0,
+    "module": "s00_couplers_imp_GLDHQ2"
+   },
+   "auto_pc": {
+    "lut": 359,
+    "ff": 428,
+    "bram": 0.0,
+    "module": "sys_ps_axi_periph_imp_auto_pc_0"
+   },
+   "inst": {
+    "lut": 359,
+    "ff": 428,
+    "bram": 0.0,
+    "module": "sys_ps_axi_periph_imp_auto_pc_0_axi_protocol_converter_v2_1_37_axi_protocol_converter"
+   },
+   "gen_axilite.gen_b2s_conv.axilite_b2s": {
+    "lut": 359,
+    "ff": 428,
+    "bram": 0.0,
+    "module": "sys_ps_axi_periph_imp_auto_pc_0_axi_protocol_converter_v2_1_37_b2s"
+   },
+   "axi_mem_intercon": {
+    "lut": 266,
+    "ff": 334,
+    "bram": 0.0,
+    "module": "sys_axi_mem_intercon_0"
+   },
+   "gen_axi4_axi3.axi3_conv_inst": {
+    "lut": 266,
+    "ff": 334,
+    "bram": 0.0,
+    "module": "sys_axi_mem_intercon_imp_auto_pc_0_axi_protocol_converter_v2_1_37_axi3_conv"
+   },
+   "pl": {
+    "lut": 1303,
+    "ff": 1724,
+    "bram": 4.5,
+    "module": "sys_pl_0"
+   },
+   "U0": {
+    "lut": 1303,
+    "ff": 1724,
+    "bram": 4.5,
+    "module": "sys_pl_0_recorder_z7"
+   },
+   "front": {
+    "lut": 268,
+    "ff": 456,
+    "bram": 2.5,
+    "module": "sys_pl_0_recorder"
+   },
+   "(front)": {
+    "lut": 3,
+    "ff": 52,
+    "bram": 0.0,
+    "module": "sys_pl_0_recorder"
+   },
+   "pack": {
+    "lut": 79,
+    "ff": 237,
+    "bram": 0.0,
+    "module": "sys_pl_0_packer"
+   },
+   "store": {
+    "lut": 54,
+    "ff": 39,
+    "bram": 2.5,
+    "module": "sys_pl_0_axis_fifo"
+   },
+   "thermometer": {
+    "lut": 102,
+    "ff": 88,
+    "bram": 0.0,
+    "module": "sys_pl_0_tmp102"
+   },
+   "engine": {
+    "lut": 92,
+    "ff": 54,
+    "bram": 0.0,
+    "module": "sys_pl_0_i2c_byte"
+   },
+   "dma": {
+    "lut": 993,
+    "ff": 1234,
+    "bram": 1.0,
+    "module": "sys_pl_0_dma"
+   },
+   "(dma)": {
+    "lut": 6,
+    "ff": 84,
+    "bram": 0.0,
+    "module": "sys_pl_0_dma"
+   },
+   "file_i": {
+    "lut": 420,
+    "ff": 394,
+    "bram": 0.0,
+    "module": "sys_pl_0_axil_file"
+   },
+   "g[0].quick.ring_i": {
+    "lut": 44,
+    "ff": 144,
+    "bram": 0.0,
+    "module": "sys_pl_0_ring_ahead"
+   },
+   "g[1].quick.ring_i": {
+    "lut": 41,
+    "ff": 169,
+    "bram": 0.0,
+    "module": "sys_pl_0_ring_ahead_1"
+   },
+   "join_i": {
+    "lut": 59,
+    "ff": 8,
+    "bram": 0.0,
+    "module": "sys_pl_0_axi_join"
+   },
+   "rx_i": {
+    "lut": 125,
+    "ff": 107,
+    "bram": 0.5,
+    "module": "sys_pl_0_axi_write"
+   },
+   "tx_i": {
+    "lut": 187,
+    "ff": 109,
+    "bram": 0.5,
+    "module": "sys_pl_0_axi_read"
+   },
+   "watch": {
+    "lut": 126,
+    "ff": 219,
+    "bram": 0.0,
+    "module": "sys_pl_0_axi_monitor"
+   }
+  }
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "check": "906E",
+ "two_bits_apart": 32767,
+ "two_bits": {
+  "sum": 6.115,
+  "crc": 0
+ },
+ "burst": {
+  "sum": 0.17,
+  "crc": 0
+ },
+ "swap": {
+  "sum": 100.0,
+  "crc": 0
+ },
+ "changed": {
+  "cobs": 99.12,
+  "crc": 0
+ },
+ "missing": {
+  "cobs": 2.72,
+  "crc": 0
+ },
+ "added": {
+  "cobs": 2.5,
+  "crc": 0
+ },
+ "slip": {
+  "typical": 1051,
+  "worst": 2085
+ },
+ "cobs": {
+  "typical": 1046,
+  "worst": 1048,
+  "best": 1044
+ }
+}

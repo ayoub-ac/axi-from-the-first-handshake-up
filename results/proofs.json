@@ -1,0 +1,11 @@
+{
+ "copy": true,
+ "down": true,
+ "fifo": true,
+ "fifo-packets": true,
+ "fifo-shows": true,
+ "mux": true,
+ "mux-fair": true,
+ "up": true,
+ "up-keep": true
+}

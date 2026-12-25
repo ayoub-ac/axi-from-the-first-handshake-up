@@ -1,0 +1,156 @@
+{
+ "amd_dma": {
+  "lut": 1981,
+  "ff": 3579,
+  "bram": 2.0
+ },
+ "axi_dma": {
+  "lut": 1981,
+  "ff": 3579,
+  "bram": 2.0
+ },
+ "axi_dma_rst_module": {
+  "lut": 33,
+  "ff": 94,
+  "bram": 0.0
+ },
+ "axi_sg": {
+  "lut": 377,
+  "ff": 1192,
+  "bram": 0.0
+ },
+ "axi_sg_ftch_q_mngr": {
+  "lut": 65,
+  "ff": 453,
+  "bram": 0.0
+ },
+ "axi_sg_updt_mngr": {
+  "lut": 45,
+  "ff": 80,
+  "bram": 0.0
+ },
+ "axi_sg_updt_q_mngr": {
+  "lut": 49,
+  "ff": 210,
+  "bram": 0.0
+ },
+ "axi_sg_intrpt": {
+  "lut": 56,
+  "ff": 54,
+  "bram": 0.0
+ },
+ "axi_sg_datamover": {
+  "lut": 96,
+  "ff": 262,
+  "bram": 0.0
+ },
+ "axi_sg_ftch_mngr": {
+  "lut": 66,
+  "ff": 107,
+  "bram": 0.0
+ },
+ "axi_dma_mm2s_mngr": {
+  "lut": 61,
+  "ff": 158,
+  "bram": 0.0
+ },
+ "axi_dma_mm2s_sg_if": {
+  "lut": 52,
+  "ff": 140,
+  "bram": 0.0
+ },
+ "axi_dma_s2mm_mngr": {
+  "lut": 25,
+  "ff": 91,
+  "bram": 0.0
+ },
+ "axi_dma_s2mm_sg_if": {
+  "lut": 11,
+  "ff": 57,
+  "bram": 0.0
+ },
+ "axi_dma_reg_module": {
+  "lut": 281,
+  "ff": 587,
+  "bram": 0.0
+ },
+ "axi_dma_register_s2mm": {
+  "lut": 70,
+  "ff": 95,
+  "bram": 0.0
+ },
+ "axi_dma_lite_if": {
+  "lut": 140,
+  "ff": 389,
+  "bram": 0.0
+ },
+ "axi_dma_register": {
+  "lut": 69,
+  "ff": 95,
+  "bram": 0.0
+ },
+ "axi_datamover": {
+  "lut": 1194,
+  "ff": 1443,
+  "bram": 2.0
+ },
+ "axi_datamover_mm2s_full_wrap": {
+  "lut": 402,
+  "ff": 469,
+  "bram": 1.0
+ },
+ "axi_datamover_s2mm_full_wrap": {
+  "lut": 792,
+  "ff": 974,
+  "bram": 1.0
+ },
+ "system": {
+  "sys_wrapper": {
+   "lut": 5151,
+   "ff": 7676,
+   "bram": 3.0
+  },
+  "sc": {
+   "lut": 2896,
+   "ff": 3593,
+   "bram": 0.0
+  },
+  "dma": {
+   "lut": 1822,
+   "ff": 3551,
+   "bram": 2.0
+  },
+  "fifo": {
+   "lut": 47,
+   "ff": 53,
+   "bram": 1.0
+  }
+ },
+ "amd_simple": {
+  "lut": 1417,
+  "ff": 1900,
+  "bram": 2.0
+ },
+ "system_ic": {
+  "sys_wrapper": {
+   "lut": 2938,
+   "ff": 4898,
+   "bram": 3.0
+  },
+  "dma": {
+   "lut": 1819,
+   "ff": 3549,
+   "bram": 2.0
+  },
+  "fifo": {
+   "lut": 47,
+   "ff": 53,
+   "bram": 1.0
+  },
+  "ic": {
+   "lut": 687,
+   "ff": 817,
+   "bram": 0.0
+  }
+ }
+}

@@ -1,0 +1,7 @@
+ID     Severity  Exception   Source (From)  Destination (To)
+-----  --------  ----------  -------------  ----------------------------
+CDC-1  Critical  False Path  ja_sdata[0]    .../converters/pin_reg[0]/D
+CDC-1  Critical  False Path  ja_sdata[1]    .../converters/pin_reg[1]/D
+CDC-1  Critical  False Path  sda            .../thermometer/step_reg[1]/D
+CDC-3  Info      False Path  scl            .../sync_c/chain_reg[0]/D
+CDC-3  Info      False Path  sda            .../sync_d/chain_reg[0]/D

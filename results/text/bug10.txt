@@ -1,0 +1,5 @@
+as it was sent:                good
+one bit wrong:                 damaged
+the last data byte is missing: damaged
+the first byte is missing:     good
+three zeros in front of it:    good

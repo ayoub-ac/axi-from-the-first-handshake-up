@@ -1,0 +1,6 @@
+the PC sent   1 bytes, the board got   1
+the PC sent   5 bytes, the board got   5
+the PC sent  17 bytes, the board got  17
+the PC sent  18 bytes, the board got  18
+the PC sent  19 bytes, the board got  19
+the PC sent 100 bytes, the board got 100

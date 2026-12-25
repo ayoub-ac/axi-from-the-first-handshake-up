@@ -1,0 +1,204 @@
+{
+ "stream": {
+  "FIFO: `tvalid` waits for `tready`": {
+   "easy": [],
+   "pauses": [],
+   "shy": [
+    "same_packets"
+   ],
+   "proof": false
+  },
+  "FIFO: \"full\" comes one word too late": {
+   "easy": [],
+   "pauses": [
+    "same_packets"
+   ],
+   "shy": [
+    "same_packets"
+   ],
+   "proof": true
+  },
+  "FIFO for packets: a hole is forgotten": {
+   "easy": [],
+   "pauses": [
+    "never_a_hole"
+   ],
+   "shy": [
+    "never_a_hole"
+   ],
+   "proof": false
+  },
+  "`axis_up`: takes a byte while its word waits": {
+   "easy": [],
+   "pauses": [
+    "same_packets"
+   ],
+   "shy": [
+    "same_packets"
+   ],
+   "proof": true
+  },
+  "`axis_up`: `tkeep` is not cleared": {
+   "easy": [
+    "same_packets"
+   ],
+   "pauses": [
+    "same_packets"
+   ],
+   "shy": [
+    "same_packets"
+   ],
+   "proof": false
+  },
+  "`axis_down`: the next word comes too early": {
+   "easy": [],
+   "pauses": [
+    "same_packets"
+   ],
+   "shy": [
+    "same_packets"
+   ],
+   "proof": true
+  },
+  "`axis_mux`: decides while a word waits": {
+   "easy": [],
+   "pauses": [
+    "packets_stay_whole"
+   ],
+   "shy": [
+    "packets_stay_whole"
+   ],
+   "proof": true,
+   "says": [
+    5,
+    15,
+    1
+   ]
+  },
+  "`axis_mux`: decides after each word": {
+   "easy": [
+    "packets_stay_whole"
+   ],
+   "pauses": [
+    "packets_stay_whole"
+   ],
+   "shy": [
+    "packets_stay_whole"
+   ],
+   "proof": false,
+   "says": [
+    0,
+    8,
+    80,
+    2,
+    6,
+    0
+   ]
+  },
+  "`axis_mux`: sender 0 always wins": {
+   "easy": [
+    "packets_stay_whole"
+   ],
+   "pauses": [
+    "packets_stay_whole"
+   ],
+   "shy": [
+    "packets_stay_whole"
+   ],
+   "proof": false,
+   "says": [
+    64
+   ]
+  },
+  "`axis_copy`: does not remember who has the word": {
+   "easy": [],
+   "pauses": [
+    "both_get_everything"
+   ],
+   "shy": [
+    "both_get_everything"
+   ],
+   "proof": false,
+   "says": [
+    500,
+    999,
+    1032
+   ]
+  },
+  "`axis_copy`: each side waits for the other one": {
+   "easy": [],
+   "pauses": [],
+   "shy": [
+    "both_get_everything"
+   ],
+   "proof": true,
+   "says": [
+    1,
+    1,
+    1
+   ]
+  }
+ },
+ "memory": {
+  "The strobes are ignored": {
+   "foreign": [
+    "like_a_bytearray",
+    "both_ways"
+   ],
+   "own": []
+  },
+  "The output does not wait for `rready`": {
+   "foreign": [
+    "like_a_bytearray",
+    "both_ways"
+   ],
+   "own": []
+  },
+  "The size is always four bytes": {
+   "foreign": [
+    "like_a_bytearray"
+   ],
+   "own": [
+    "fixed_and_wrap"
+   ]
+  },
+  "The ID of a read is lost": {
+   "foreign": [
+    "like_a_bytearray",
+    "both_ways"
+   ],
+   "own": []
+  },
+  "WRAP goes on like INCR": {
+   "foreign": [],
+   "own": [
+    "fixed_and_wrap"
+   ]
+  },
+  "FIXED goes on like INCR": {
+   "foreign": [],
+   "own": [
+    "fixed_and_wrap"
+   ]
+  },
+  "A read is accepted while one is running": {
+   "foreign": [
+    "both_ways"
+   ],
+   "own": [
+    "one_beat_per_clock"
+   ]
+  },
+  "A write is accepted while one is running": {
+   "foreign": [
+    "like_a_bytearray",
+    "both_ways"
+   ],
+   "own": []
+  },
+  "The next address is not rounded": {
+   "foreign": [],
+   "own": []
+  }
+ }
+}

@@ -1,0 +1,2 @@
+1000 bytes came back, 0 words are wrong, status 0
+one packet needs 4955 ns, the program works in 1716 of them

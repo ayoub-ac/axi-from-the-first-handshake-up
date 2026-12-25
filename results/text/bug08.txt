@@ -1,0 +1,2 @@
+round 39 stands still
+the DMA has stored 78 packets, the program has seen 77

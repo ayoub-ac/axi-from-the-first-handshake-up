@@ -1,0 +1,4 @@
+bursts: 0fa0 (16), 0fe0 (16), 1020 (8)
+words  0 to 23 are at 0fa0 to 0ffc
+words 24 to 31 are at 0000 to 001c
+words 32 to 39 are at 1020 to 103c

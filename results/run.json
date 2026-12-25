@@ -1,0 +1,86 @@
+{
+ "amd": {
+  "ok": true,
+  "wrong": "",
+  "text": 5320,
+  "data": 40,
+  "bss": 92160
+ },
+ "amd_long": {
+  "ok": true,
+  "wrong": "",
+  "text": 4884,
+  "data": 0,
+  "bss": 59392
+ },
+ "amd_parts": {
+  "ok": true,
+  "wrong": "",
+  "text": 4432,
+  "data": 0,
+  "bss": 59392
+ },
+ "bug08": {
+  "ok": true,
+  "wrong": "",
+  "text": 5076,
+  "data": 0,
+  "bss": 59392
+ },
+ "bug08-good": {
+  "ok": true,
+  "wrong": "",
+  "text": 5076,
+  "data": 0,
+  "bss": 59392
+ },
+ "forward": {
+  "ok": true,
+  "wrong": "",
+  "text": 4664,
+  "data": 0,
+  "bss": 59392
+ },
+ "loop": {
+  "ok": true,
+  "wrong": "",
+  "text": 6032,
+  "data": 0,
+  "bss": 92160
+ },
+ "loop-30": {
+  "ok": true,
+  "wrong": "",
+  "text": 6032,
+  "data": 0,
+  "bss": 92160
+ },
+ "loop-ahead": {
+  "ok": true,
+  "wrong": "",
+  "text": 6032,
+  "data": 0,
+  "bss": 92160
+ },
+ "one": {
+  "ok": true,
+  "wrong": "",
+  "text": 4848,
+  "data": 0,
+  "bss": 59392
+ },
+ "record": {
+  "ok": true,
+  "wrong": "",
+  "text": 5072,
+  "data": 4,
+  "bss": 59392
+ },
+ "show": {
+  "ok": true,
+  "wrong": "",
+  "text": 4648,
+  "data": 0,
+  "bss": 59392
+ }
+}

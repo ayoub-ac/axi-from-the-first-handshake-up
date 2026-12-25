@@ -1,0 +1,13 @@
+no rule: 324 states, 1 of them stuck
+  1. master 0 asks A
+  2. master 0 asks B
+  3. master 1 asks B
+  4. master 1 asks A
+  5. B accepts master 0
+  6. B accepts master 1
+  7. A accepts master 1
+  8. A accepts master 0
+  9. A offers data for master 1
+ 10. B offers data for master 0
+a run with random events gets stuck in 4.9 % of all cases
+one slave at a time: 81 states, 0 of them stuck

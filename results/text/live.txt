@@ -1,0 +1,23 @@
+$ ping -c 3 -W 10 192.168.50.5
+PING 192.168.50.5 (192.168.50.5) 56(84) bytes of data.
+64 bytes from 192.168.50.5: icmp_seq=1 ttl=64 time=57.8 ms
+64 bytes from 192.168.50.5: icmp_seq=2 ttl=64 time=38.4 ms
+64 bytes from 192.168.50.5: icmp_seq=3 ttl=64 time=46.7 ms
+
+--- 192.168.50.5 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2007ms
+rtt min/avg/max/mdev = 38.443/47.651/57.840/7.949 ms
+
+$ ip neigh show dev rec0
+192.168.50.5 lladdr 02:00:00:00:00:05 REACHABLE 
+
+$ python3 record.py 192.168.50.5 12 samples.csv
+12 packets from 192.168.50.5, the last one has number 11
+temperature 21.50 degrees, last samples (3520, 2450)
+lost in the board: 0, lost on the way: 0
+
+$ head -3 samples.csv
+1149260,3253,1349
+1150260,3259,1348
+1151260,3264,1348
+

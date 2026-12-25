@@ -1,0 +1,6 @@
+training word 2C, SETTLE 4:  locked 11111111  counting 11111111
+training word 0F, SETTLE 4:  locked 11111111  counting 11111111
+training word 33, SETTLE 4:  locked 11111111  counting 00111101
+training word 55, SETTLE 4:  locked 11111111  counting 00110100
+training word 2C, SETTLE 2:  locked 10111110  counting 10111110
+training word 2C, SETTLE 1:  locked 00000000  counting 00000000

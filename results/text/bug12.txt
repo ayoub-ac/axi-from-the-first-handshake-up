@@ -1,0 +1,2 @@
+memory A: done after 33 clocks, all words are right
+memory B: no word in 6 us

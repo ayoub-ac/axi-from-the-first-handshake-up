@@ -1,0 +1,72 @@
+/dts-v1/;
+
+/* arty-z7.dts - what the emulator builds: the parts of a Zynq-7020 that the programs of the book use */
+
+/ {
+	#address-cells = <1>;
+	#size-cells = <1>;
+	compatible = "xlnx,zynq-7000";
+	model = "Arty Z7-20 for the emulator";
+
+	aliases {
+		serial0 = &uart0;
+		serial1 = &uart1;
+	};
+
+	cpus {
+		#address-cells = <1>;
+		#size-cells = <0>;
+		cpu@0 { compatible = "arm,cortex-a9"; device_type = "cpu"; reg = <0>; };
+		cpu@1 { compatible = "arm,cortex-a9"; device_type = "cpu"; reg = <1>; };
+	};
+
+	memory@0 {
+		device_type = "memory";
+		reg = <0x0 0x20000000>;
+	};
+
+	amba: amba {
+		compatible = "simple-bus";
+		#address-cells = <1>;
+		#size-cells = <1>;
+		interrupt-parent = <&intc>;
+		ranges;
+
+		intc: interrupt-controller@f8f01000 {
+			compatible = "arm,cortex-a9-gic";
+			#interrupt-cells = <3>;
+			interrupt-controller;
+			reg = <0xf8f01000 0x1000>, <0xf8f00100 0x100>;
+		};
+
+		global_timer: timer@f8f00200 { compatible = "arm,cortex-a9-global-timer"; reg = <0xf8f00200 0x20>; interrupts = <1 11 0x301>; };
+		private_timer: timer@f8f00600 { compatible = "arm,cortex-a9-twd-timer"; reg = <0xf8f00600 0x20>; interrupts = <1 13 0x301>; };
+
+		l2: cache-controller@f8f02000 { compatible = "l2x0"; reg = <0xf8f02000 0x1000>; };
+
+		uart0: serial@e0000000 { compatible = "xlnx,xuartps", "cdns,uart-r1p8"; reg = <0xe0000000 0x1000>; interrupts = <0 27 4>; };
+		uart1: serial@e0001000 { compatible = "xlnx,xuartps", "cdns,uart-r1p8"; reg = <0xe0001000 0x1000>; interrupts = <0 50 4>; };
+
+		gpio0: gpio@e000a000 {
+			compatible = "xlnx,zynq-gpio-1.0";
+			#gpio-cells = <2>;
+			gpio-controller;
+			interrupts = <0 20 4>;
+			reg = <0xe000a000 0x1000>;
+		};
+
+		ddrc: memory-controller@f8006000 { compatible = "xlnx,zynq-ddrc-a05"; reg = <0xf8006000 0x1000>; };
+
+		slcr: slcr@f8000000 {
+			compatible = "xlnx,zynq-slcr", "syscon";
+			reg = <0xf8000000 0x1000>;
+			#gpio-cells = <1>;
+			gpio-controller;
+		};
+
+		devcfg: devcfg@f8007000 { compatible = "xlnx,ps7-dev-cfg"; reg = <0xf8007000 0x100>; interrupts = <0 8 4>; };
+		ttc0: timer@f8001000 { compatible = "cdns,ttc"; reg = <0xf8001000 0x1000>; interrupts = <0 10 4>, <0 11 4>, <0 12 4>; };
+		ttc1: timer@f8002000 { compatible = "cdns,ttc"; reg = <0xf8002000 0x1000>; interrupts = <0 37 4>, <0 38 4>, <0 39 4>; };
+		swdt: watchdog@f8005000 { compatible = "xlnx,swdt"; reg = <0xf8005000 0x10>; interrupts = <0 9 1>; pclk = <133000000>; };
+	};
+};

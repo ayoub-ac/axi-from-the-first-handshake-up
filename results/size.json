@@ -1,0 +1,272 @@
+{
+ "axi_join": {
+  "bram": 0,
+  "ff": 8,
+  "lut": 220,
+  "memory": 0
+ },
+ "axi_monitor": {
+  "bram": 0,
+  "ff": 267,
+  "lut": 76,
+  "memory": 12
+ },
+ "axi_ram": {
+  "bram": 1,
+  "ff": 86,
+  "lut": 189,
+  "memory": 0
+ },
+ "axi_read": {
+  "bram": 0.5,
+  "ff": 109,
+  "lut": 185,
+  "memory": 0
+ },
+ "axi_read-1": {
+  "bram": 0,
+  "ff": 135,
+  "lut": 188,
+  "memory": 24
+ },
+ "axi_read-2": {
+  "bram": 0.5,
+  "ff": 106,
+  "lut": 171,
+  "memory": 0
+ },
+ "axi_read-64": {
+  "bram": 1,
+  "ff": 112,
+  "lut": 197,
+  "memory": 0
+ },
+ "axi_read-8": {
+  "bram": 0.5,
+  "ff": 112,
+  "lut": 179,
+  "memory": 0
+ },
+ "axi_write": {
+  "bram": 0.5,
+  "ff": 108,
+  "lut": 137,
+  "memory": 32
+ },
+ "axi_write-64": {
+  "bram": 1,
+  "ff": 108,
+  "lut": 142,
+  "memory": 32
+ },
+ "axi_xbar": {
+  "bram": 0,
+  "ff": 72,
+  "lut": 499,
+  "memory": 0
+ },
+ "axil_file": {
+  "bram": 0,
+  "ff": 562,
+  "lut": 204,
+  "memory": 0
+ },
+ "axil_wall": {
+  "bram": 0,
+  "ff": 154,
+  "lut": 44,
+  "memory": 0
+ },
+ "axis_check": {
+  "bram": 0,
+  "ff": 41,
+  "lut": 17,
+  "memory": 0
+ },
+ "axis_copy": {
+  "bram": 0,
+  "ff": 2,
+  "lut": 5,
+  "memory": 0
+ },
+ "axis_down": {
+  "bram": 0,
+  "ff": 37,
+  "lut": 33,
+  "memory": 0
+ },
+ "axis_fifo": {
+  "bram": 1,
+  "ff": 32,
+  "lut": 44,
+  "memory": 0
+ },
+ "axis_fifo-packets": {
+  "bram": 1,
+  "ff": 33,
+  "lut": 52,
+  "memory": 0
+ },
+ "axis_fifo-small": {
+  "bram": 0,
+  "ff": 54,
+  "lut": 49,
+  "memory": 26
+ },
+ "axis_mux": {
+  "bram": 0,
+  "ff": 2,
+  "lut": 43,
+  "memory": 0
+ },
+ "axis_mux-4": {
+  "bram": 0,
+  "ff": 3,
+  "lut": 49,
+  "memory": 0
+ },
+ "axis_shift": {
+  "bram": 0,
+  "ff": 28,
+  "lut": 70,
+  "memory": 0
+ },
+ "axis_up": {
+  "bram": 0,
+  "ff": 40,
+  "lut": 27,
+  "memory": 0
+ },
+ "cobs_dec": {
+  "bram": 0,
+  "ff": 38,
+  "lut": 62,
+  "memory": 8
+ },
+ "cobs_enc": {
+  "bram": 0.5,
+  "ff": 46,
+  "lut": 100,
+  "memory": 0
+ },
+ "ddr_rx": {
+  "bram": 0,
+  "ff": 69,
+  "lut": 36,
+  "memory": 8
+ },
+ "ddr_tx": {
+  "bram": 0,
+  "ff": 12,
+  "lut": 6,
+  "memory": 0
+ },
+ "dma": {
+  "bram": 1,
+  "ff": 1114,
+  "lut": 944,
+  "memory": 44
+ },
+ "dma-ahead": {
+  "bram": 1,
+  "ff": 1234,
+  "lut": 1019,
+  "memory": 44
+ },
+ "dma_one": {
+  "bram": 1,
+  "ff": 642,
+  "lut": 526,
+  "memory": 32
+ },
+ "eth_mac": {
+  "bram": 2.5,
+  "ff": 305,
+  "lut": 292,
+  "memory": 24
+ },
+ "mdio_read": {
+  "bram": 0,
+  "ff": 47,
+  "lut": 17,
+  "memory": 0
+ },
+ "mii_rx": {
+  "bram": 0,
+  "ff": 70,
+  "lut": 79,
+  "memory": 8
+ },
+ "mii_tx": {
+  "bram": 0,
+  "ff": 51,
+  "lut": 91,
+  "memory": 0
+ },
+ "net_rx": {
+  "bram": 0,
+  "ff": 397,
+  "lut": 228,
+  "memory": 0
+ },
+ "net_tx": {
+  "bram": 0,
+  "ff": 462,
+  "lut": 325,
+  "memory": 14
+ },
+ "net_udp": {
+  "bram": 1,
+  "ff": 1119,
+  "lut": 685,
+  "memory": 22
+ },
+ "packer": {
+  "bram": 0,
+  "ff": 237,
+  "lut": 64,
+  "memory": 0
+ },
+ "recorder": {
+  "bram": 4.5,
+  "ff": 463,
+  "lut": 247,
+  "memory": 0
+ },
+ "ring": {
+  "bram": 0,
+  "ff": 114,
+  "lut": 59,
+  "memory": 0
+ },
+ "ring_ahead": {
+  "bram": 0,
+  "ff": 174,
+  "lut": 107,
+  "memory": 0
+ },
+ "skid": {
+  "bram": 0,
+  "ff": 18,
+  "lut": 8,
+  "memory": 0
+ },
+ "spi_adc": {
+  "bram": 0,
+  "ff": 44,
+  "lut": 15,
+  "memory": 0
+ },
+ "tmp102": {
+  "bram": 0,
+  "ff": 88,
+  "lut": 87,
+  "memory": 0
+ },
+ "word_find": {
+  "bram": 0,
+  "ff": 12,
+  "lut": 14,
+  "memory": 0
+ }
+}

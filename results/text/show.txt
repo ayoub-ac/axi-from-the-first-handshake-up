@@ -1,0 +1,5 @@
+........  empty
+DDDDD...  five buffers are given to the DMA
+rrDDD...  two packets have arrived
+.rDDD...  the program has taken the first one
+.rDDDD..  and has given its buffer back

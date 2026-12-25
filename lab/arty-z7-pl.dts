@@ -1,0 +1,34 @@
+/* arty-z7-pl.dts - the same board with the ways into the PL; lab/bridge.py sits at the other end of the socket */
+/include/ "arty-z7.dts"
+
+/ {
+	amba_pl: amba_pl {
+		#address-cells = <1>;
+		#size-cells = <1>;
+		compatible = "simple-bus";
+		interrupt-parent = <&intc>;
+		ranges;
+
+		pl: cosim@0 { compatible = "remote-port"; sync = <1>; chrdev-id = "pl"; };
+
+		gp0: m_axi_gp0@40000000 { compatible = "remote-port-memory-master"; remote-ports = <&pl 7>; reg = <0x40000000 0x40000000>; };
+		gp1: m_axi_gp1@80000000 { compatible = "remote-port-memory-master"; remote-ports = <&pl 8>; reg = <0x80000000 0x40000000>; };
+		hp0: s_axi_hp0@0 { compatible = "remote-port-memory-slave"; remote-ports = <&pl 2>; };
+		acp: s_axi_acp@0 { compatible = "remote-port-memory-slave"; remote-ports = <&pl 6>; };
+
+		irq_f2p: irq_f2p@0 {
+			compatible = "remote-port-gpio";
+			remote-ports = <&pl 9>;
+			num-gpios = <16>;
+			interrupts = <0 29 4>, <0 30 4>, <0 31 4>, <0 32 4>, <0 33 4>, <0 34 4>, <0 35 4>, <0 36 4>,
+			             <0 52 4>, <0 53 4>, <0 54 4>, <0 55 4>, <0 56 4>, <0 57 4>, <0 58 4>, <0 59 4>;
+		};
+
+		resets: fclk_reset@0 {
+			compatible = "remote-port-gpio";
+			remote-ports = <&pl 10>;
+			num-gpios = <4>;
+			gpios = <&slcr 2>, <&slcr 3>, <&slcr 4>, <&slcr 5>;
+		};
+	};
+};

@@ -1,0 +1,7 @@
+net.core.rmem_max is 212992
+  nothing wanted, room  212992:   93 packets wait,  23.8 ms
+   100000 wanted, room  200000:   87 packets wait,  22.3 ms
+   200000 wanted, room  400000:  174 packets wait,  44.5 ms
+  4194304 wanted, room  425984:  185 packets wait,  47.4 ms
+/proc/net/udp: port 40000, drops 7815
+/proc/net/snmp: UdpRcvbufErrors 31461

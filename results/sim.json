@@ -1,0 +1,687 @@
+{
+ "adc_sum": {
+  "failed": [],
+  "passed": [
+   "sums"
+  ]
+ },
+ "any_byte": {
+  "failed": [],
+  "passed": [
+   "to_any_byte"
+  ]
+ },
+ "axi_nobody": {
+  "failed": [],
+  "passed": [
+   "always_decerr"
+  ]
+ },
+ "axi_ram": {
+  "failed": [],
+  "passed": [
+   "like_a_bytearray",
+   "both_ways",
+   "fixed_and_wrap",
+   "one_beat_per_clock"
+  ]
+ },
+ "axi_ram_err": {
+  "failed": [],
+  "passed": [
+   "answers_outside"
+  ]
+ },
+ "axi_ram_reg": {
+  "failed": [],
+  "passed": [
+   "like_a_bytearray",
+   "both_ways",
+   "fixed_and_wrap",
+   "one_beat_per_clock"
+  ]
+ },
+ "axi_read": {
+  "failed": [],
+  "passed": [
+   "out_of_memory"
+  ]
+ },
+ "axi_read64": {
+  "failed": [],
+  "passed": [
+   "out_of_memory"
+  ]
+ },
+ "axi_write": {
+  "failed": [],
+  "passed": [
+   "into_memory"
+  ]
+ },
+ "axi_write64": {
+  "failed": [],
+  "passed": [
+   "into_memory"
+  ]
+ },
+ "axi_xbar": {
+  "failed": [],
+  "passed": [
+   "two_by_two"
+  ]
+ },
+ "axi_xbar-reads": {
+  "failed": [],
+  "passed": [
+   "who_works_where",
+   "price_of_the_arbiter",
+   "price_of_the_rule",
+   "turns_are_not_words",
+   "silence_spreads"
+  ]
+ },
+ "axil_wall": {
+  "failed": [],
+  "passed": [
+   "the_wall"
+  ]
+ },
+ "axis_check": {
+  "failed": [],
+  "passed": [
+   "three_mistakes"
+  ]
+ },
+ "axis_copy": {
+  "failed": [],
+  "passed": [
+   "both_get_everything"
+  ]
+ },
+ "axis_copy_n": {
+  "failed": [],
+  "passed": [
+   "all_get_everything"
+  ]
+ },
+ "axis_down": {
+  "failed": [],
+  "passed": [
+   "same_packets"
+  ]
+ },
+ "axis_fifo": {
+  "failed": [],
+  "passed": [
+   "same_packets"
+  ]
+ },
+ "axis_fifo-packets": {
+  "failed": [],
+  "passed": [
+   "same_packets",
+   "whole_packets",
+   "never_a_hole"
+  ]
+ },
+ "axis_mux": {
+  "failed": [],
+  "passed": [
+   "packets_stay_whole"
+  ]
+ },
+ "axis_mux_fast": {
+  "failed": [],
+  "passed": [
+   "packets_stay_whole"
+  ]
+ },
+ "axis_mux_fast-clocks": {
+  "failed": [],
+  "passed": [
+   "clocks_for_a_packet"
+  ]
+ },
+ "axis_shift": {
+  "failed": [],
+  "passed": [
+   "any_first_byte"
+  ]
+ },
+ "axis_up": {
+  "failed": [],
+  "passed": [
+   "same_packets"
+  ]
+ },
+ "axis_watch": {
+  "failed": [],
+  "passed": [
+   "every_clock_has_a_reason"
+  ]
+ },
+ "bug01-bad": {
+  "failed": [],
+  "passed": [
+   "stage"
+  ]
+ },
+ "bug01-good": {
+  "failed": [],
+  "passed": [
+   "stage"
+  ]
+ },
+ "bug02-bad": {
+  "failed": [],
+  "passed": [
+   "collect"
+  ]
+ },
+ "bug02-good": {
+  "failed": [],
+  "passed": [
+   "collect"
+  ]
+ },
+ "bug03-bad": {
+  "failed": [],
+  "passed": [
+   "choose"
+  ]
+ },
+ "bug03-good": {
+  "failed": [],
+  "passed": [
+   "choose"
+  ]
+ },
+ "bug04-bad": {
+  "failed": [],
+  "passed": [
+   "one_burst"
+  ]
+ },
+ "bug04-good": {
+  "failed": [],
+  "passed": [
+   "one_burst"
+  ]
+ },
+ "bug05-bad": {
+  "failed": [],
+  "passed": [
+   "border"
+  ]
+ },
+ "bug05-good": {
+  "failed": [],
+  "passed": [
+   "border"
+  ]
+ },
+ "bug06-bad": {
+  "failed": [],
+  "passed": [
+   "too_early"
+  ]
+ },
+ "bug06-good": {
+  "failed": [],
+  "passed": [
+   "too_early"
+  ]
+ },
+ "bug06-late": {
+  "failed": [],
+  "passed": [
+   "too_early"
+  ]
+ },
+ "bug07-bad": {
+  "failed": [],
+  "passed": [
+   "around"
+  ]
+ },
+ "bug07-good": {
+  "failed": [],
+  "passed": [
+   "around"
+  ]
+ },
+ "bug09-bad": {
+  "failed": [],
+  "passed": [
+   "converter"
+  ]
+ },
+ "bug09-good": {
+  "failed": [],
+  "passed": [
+   "converter"
+  ]
+ },
+ "bug10-bad": {
+  "failed": [],
+  "passed": [
+   "check"
+  ]
+ },
+ "bug10-good": {
+  "failed": [],
+  "passed": [
+   "check"
+  ]
+ },
+ "bug11-bad": {
+  "failed": [],
+  "passed": [
+   "payload"
+  ]
+ },
+ "bug11-good": {
+  "failed": [],
+  "passed": [
+   "payload"
+  ]
+ },
+ "bug12-bad": {
+  "failed": [],
+  "passed": [
+   "polite"
+  ]
+ },
+ "bug12-good": {
+  "failed": [],
+  "passed": [
+   "polite"
+  ]
+ },
+ "burst_check": {
+  "failed": [],
+  "passed": [
+   "legal_or_not"
+  ]
+ },
+ "burst_cut2": {
+  "failed": [],
+  "passed": [
+   "as_calculated"
+  ]
+ },
+ "burst_cut3": {
+  "failed": [],
+  "passed": [
+   "as_calculated"
+  ]
+ },
+ "cobs_dec": {
+  "failed": [],
+  "passed": [
+   "decoder",
+   "the_zero_is_lost"
+  ]
+ },
+ "cobs_enc": {
+  "failed": [],
+  "passed": [
+   "encoder"
+  ]
+ },
+ "ddr_pair-4900": {
+  "failed": [],
+  "passed": [
+   "two_chips"
+  ]
+ },
+ "ddr_pair-5100": {
+  "failed": [],
+  "passed": [
+   "two_chips"
+  ]
+ },
+ "ddr_pair-wave": {
+  "failed": [],
+  "passed": [
+   "three_bytes"
+  ]
+ },
+ "ddr_pair0": {
+  "failed": [],
+  "passed": [
+   "two_chips"
+  ]
+ },
+ "ddr_pair4900": {
+  "failed": [],
+  "passed": [
+   "two_chips"
+  ]
+ },
+ "ddr_pair5100": {
+  "failed": [],
+  "passed": [
+   "two_chips"
+  ]
+ },
+ "dma": {
+  "failed": [],
+  "passed": [
+   "both_rings",
+   "strict_memory",
+   "too_long"
+  ]
+ },
+ "dma-ahead": {
+  "failed": [],
+  "passed": [
+   "both_rings",
+   "strict_memory",
+   "too_long"
+  ]
+ },
+ "dma_one": {
+  "failed": [],
+  "passed": [
+   "both_ways",
+   "job_comes_late",
+   "packet_too_long",
+   "second_job_too_early",
+   "size_zero",
+   "size_before_address",
+   "between_two_packets",
+   "three_packets"
+  ]
+ },
+ "eth_mac": {
+  "failed": [],
+  "passed": [
+   "frames_to_the_wire",
+   "frames_from_the_wire",
+   "one_frame"
+  ]
+ },
+ "first_fault": {
+  "failed": [],
+  "passed": [
+   "only_the_first"
+  ]
+ },
+ "i2c_scan": {
+  "failed": [],
+  "passed": [
+   "who_is_there"
+  ]
+ },
+ "job_queue": {
+  "failed": [],
+  "passed": [
+   "jobs_in_order"
+  ]
+ },
+ "mdio_read": {
+  "failed": [],
+  "passed": [
+   "status"
+  ]
+ },
+ "mdio_write": {
+  "failed": [],
+  "passed": [
+   "registers"
+  ]
+ },
+ "net_udp": {
+  "failed": [],
+  "passed": [
+   "node"
+  ]
+ },
+ "order-old": {
+  "failed": [],
+  "passed": [
+   "old_value"
+  ]
+ },
+ "order_gate": {
+  "failed": [],
+  "passed": [
+   "writes_first"
+  ]
+ },
+ "packet_check": {
+  "failed": [],
+  "passed": [
+   "length_and_number"
+  ]
+ },
+ "packet_count": {
+  "failed": [],
+  "passed": [
+   "complete_packets"
+  ]
+ },
+ "packet_demo": {
+  "failed": [],
+  "passed": [
+   "one_packet",
+   "no_room"
+  ]
+ },
+ "recorder": {
+  "failed": [],
+  "passed": [
+   "packets"
+  ]
+ },
+ "ring": {
+  "failed": [],
+  "passed": [
+   "life_of_a_descriptor",
+   "kick_at_any_moment",
+   "off_means_between_two_jobs",
+   "kick_before_the_owner",
+   "ring_of_one",
+   "size_zero",
+   "one_interrupt_for_many"
+  ]
+ },
+ "ring-ahead": {
+  "failed": [],
+  "passed": [
+   "life_of_a_descriptor",
+   "kick_at_any_moment",
+   "off_means_between_two_jobs",
+   "kick_before_the_owner",
+   "ring_of_one",
+   "size_zero",
+   "one_interrupt_for_many"
+  ]
+ },
+ "show-burst": {
+  "failed": [],
+  "passed": [
+   "thirteen_bytes",
+   "order_of_addresses",
+   "reads_with_a_pause",
+   "clocks_of_a_write",
+   "both_at_once"
+  ]
+ },
+ "show-copy": {
+  "failed": [],
+  "passed": [
+   "one_after_the_other"
+  ]
+ },
+ "show-down": {
+  "failed": [],
+  "passed": [
+   "bytes_without_a_gap"
+  ]
+ },
+ "show-mux": {
+  "failed": [],
+  "passed": [
+   "two_packets_wait",
+   "clocks_for_a_packet"
+  ]
+ },
+ "slip_enc": {
+  "failed": [],
+  "passed": [
+   "escapes"
+  ]
+ },
+ "speed-1": {
+  "failed": [],
+  "passed": [
+   "bandwidth",
+   "few_bursts",
+   "no_gap"
+  ]
+ },
+ "speed-2": {
+  "failed": [],
+  "passed": [
+   "bandwidth",
+   "few_bursts",
+   "no_gap"
+  ]
+ },
+ "speed-4": {
+  "failed": [],
+  "passed": [
+   "bandwidth",
+   "few_bursts",
+   "no_gap"
+  ]
+ },
+ "speed-4x4": {
+  "failed": [],
+  "passed": [
+   "few_bursts"
+  ]
+ },
+ "speed-8": {
+  "failed": [],
+  "passed": [
+   "bandwidth",
+   "few_bursts",
+   "no_gap"
+  ]
+ },
+ "spi_adc-0": {
+  "failed": [],
+  "passed": [
+   "million_samples"
+  ]
+ },
+ "spi_adc-1": {
+  "failed": [],
+  "passed": [
+   "million_samples"
+  ]
+ },
+ "spi_adc-2": {
+  "failed": [],
+  "passed": [
+   "million_samples"
+  ]
+ },
+ "spi_adc-wave": {
+  "failed": [],
+  "passed": [
+   "one_microsecond"
+  ]
+ },
+ "still_there": {
+  "failed": [],
+  "passed": [
+   "nobody_listens"
+  ]
+ },
+ "sum_first4": {
+  "failed": [],
+  "passed": [
+   "longest_packet"
+  ]
+ },
+ "sum_first5": {
+  "failed": [],
+  "passed": [
+   "longest_packet"
+  ]
+ },
+ "tmp102": {
+  "failed": [],
+  "passed": [
+   "thermometer",
+   "a_wire_stays_low",
+   "one_reading"
+  ]
+ },
+ "tmp102-resets": {
+  "failed": [],
+  "passed": [
+   "reset_at_any_moment"
+  ]
+ },
+ "udp_sum": {
+  "failed": [],
+  "passed": [
+   "checksums"
+  ]
+ },
+ "wall-late100": {
+  "failed": [],
+  "passed": [
+   "the_answer_to_yesterday"
+  ]
+ },
+ "wall-late8": {
+  "failed": [],
+  "passed": [
+   "the_answer_to_yesterday"
+  ]
+ },
+ "where": {
+  "failed": [],
+  "passed": [
+   "one_direction"
+  ]
+ },
+ "where-ahead": {
+  "failed": [],
+  "passed": [
+   "one_direction"
+  ]
+ },
+ "whole_a7": {
+  "failed": [],
+  "passed": [
+   "from_the_pins_to_the_pc"
+  ]
+ },
+ "word_find": {
+  "failed": [],
+  "passed": [
+   "border"
+  ]
+ },
+ "word_watch": {
+  "failed": [],
+  "passed": [
+   "watch"
+  ]
+ },
+ "write-cuts": {
+  "failed": [],
+  "passed": [
+   "three_pieces",
+   "late_answers"
+  ]
+ }
+}

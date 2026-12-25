@@ -1,0 +1,5 @@
+every 1 packets: 199 interrupts, 0 wrong, 691 us, 51 % of them asleep
+every 4 packets: 50 interrupts, 0 wrong, 693 us, 57 % of them asleep
+every 8 packets: 25 interrupts, 0 wrong, 696 us, 58 % of them asleep
+words 75 %, no data 0 %, no room 0 %, nothing 24 %
+latency 5 clocks

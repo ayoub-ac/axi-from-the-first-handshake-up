@@ -1,0 +1,3 @@
+every 1 packets: 200 arrived, 0 wrong, 198 interrupts
+every 8 packets: 200 arrived, 0 wrong, 25 interrupts
+status: c01100a 8080008

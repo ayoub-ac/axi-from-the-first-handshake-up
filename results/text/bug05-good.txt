@@ -1,0 +1,2 @@
+bursts: 0fa0 (16), 0fe0 (8), 1000 (16)
+words  0 to 39 are at 0fa0 to 103c

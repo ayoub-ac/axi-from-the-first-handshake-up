@@ -1,0 +1,2 @@
+ring at 2000 with 4 descriptors
+read: 2000 2010 2020 2030 2000 2010 2020 2030 2000
